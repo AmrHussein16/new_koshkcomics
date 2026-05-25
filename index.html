@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koshk Comics - Comic Artists Platform</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f9f9f9;
+        }
+        
+        header {
+            background: white;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .logo {
+            max-width: 150px;
+            margin-bottom: 1rem;
+        }
+        
+        .tagline {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto 2rem;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 0.75rem 2rem;
+            font-size: 1rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary {
+            background: #22c55e;
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background: #16a34a;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .btn-secondary {
+            background: #ef3e79;
+            color: white;
+        }
+        
+        .btn-secondary:hover {
+            background: #d92963;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .hero {
+            background: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+        
+        .hero-image {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 1rem 0;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        .events {
+            padding: 3rem 2rem;
+        }
+        
+        .events h2 {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            color: #222;
+        }
+        
+        .event-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        
+        .event-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .event-card:hover {
+            box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+            transform: translateY(-4px);
+        }
+        
+        .event-card h3 {
+            color: #22c55e;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+        
+        .event-card p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 0.5rem;
+        }
+        
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            .cta-buttons {
+                flex-direction: column;
+            }
+            
+            .btn {
+                width: 100%;
+            }
+            
+            .tagline {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Koshk Comics</h1>
+        <p class="tagline">A website for comic artists to meet, collaborate and publish their comic books on our mobile apps on Apple and Android smart phones.</p>
+        <div class="cta-buttons">
+            <a href="#signin" class="btn btn-primary">Sign In</a>
+            <a href="#join" class="btn btn-secondary">Join</a>
+        </div>
+    </header>
+    
+    <section class="hero">
+        <div class="container">
+            <img src="https://via.placeholder.com/600x400" alt="Koshk Comics" class="hero-image">
+        </div>
+    </section>
+    
+    <section class="events">
+        <div class="container">
+            <h2>Latest Events and Activities</h2>
+            <div class="event-grid">
+                <div class="event-card">
+                    <h3>AltCom 2018 Anthology</h3>
+                    <p><strong>How to Survive a Dictatorship</strong></p>
+                    <p>AltCom 2018 takes place August 23-26 with exhibitions, international guests, and a comics fair. Join our anthology and share your comics about dictatorship experiences and strategies.</p>
+                </div>
+                
+                <div class="event-card">
+                    <h3>WWIII Exhibition</h3>
+                    <p><strong>Malmö Stadsbibliotek & Garaget</strong></p>
+                    <p>An exhibition of new works exploring satire and reflection on contemporary society. Koshk provides a platform for Arabic comic artists to publish despite strict regional publishing rules.</p>
+                </div>
+                
+                <div class="event-card">
+                    <h3>Series, Society & Censorship</h3>
+                    <p>Join our talk with Magnus Nilsson exploring how different mediums enable free expression and how censorship affects artistic practice. Learn about Koshk's role in circumventing censorship.</p>
+                </div>
+                
+                <div class="event-card">
+                    <h3>Workshop for Children</h3>
+                    <p><strong>Malmö Konsthall</strong></p>
+                    <p>Open drop-in workshop with Koshk Comics and Tusen Serier. Create comics in Swedish, English, and Arabic. Design your own character, comic-strip, and fanzine.</p>
+                </div>
+                
+                <div class="event-card">
+                    <h3>Workshop for Artists</h3>
+                    <p><strong>Malmö Konsthall</strong></p>
+                    <p>For comic artists interested in self-publishing and comic-making. Learn from Koshk Comics and Tusen Serier about bringing your work to life.</p>
+                </div>
+                
+                <div class="event-card">
+                    <h3>About Koshk</h3>
+                    <p>Koshk is an independent platform giving voice to political artists who face censorship. Through our digital platform, comic artists in the region can publish freely and reach new audiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2025 Koshk Comics. All rights reserved.</p>
+    </footer>
+</body>
+</html>
